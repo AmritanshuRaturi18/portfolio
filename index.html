@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Jagruti Mayee Dash | Journalism Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #222;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      height: 100vh;
+      background:
+        linear-gradient(rgba(0, 0, 0, 0.6),
+          rgba(0, 0, 0, 0.7)),
+        url('https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1200');
+
+      background-size: cover;
+      background-position: center;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-content h1 {
+      font-size: 65px;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      max-width: 750px;
+      margin: auto;
+      font-size: 20px;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 30px;
+      background: #38bdf8;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0284c7;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      font-size: 40px;
+      margin-bottom: 40px;
+      color: #0f172a;
+      text-align: center;
+    }
+
+    .experience-grid,
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #0f172a;
+    }
+
+    .card p {
+      margin-top: 10px;
+      line-height: 1.6;
+    }
+
+    .skills-grid div {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .skills-grid div:hover {
+      transform: scale(1.05);
+    }
+
+    .contact {
+      text-align: center;
+      background: #0f172a;
+      color: white;
+      border-radius: 20px;
+      padding: 60px 20px;
+    }
+
+    .contact p {
+      margin-top: 15px;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #020617;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media(max-width:768px) {
+
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 15px;
+      }
+
+      .hero-content h1 {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">JMD</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </header>
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <h1>Jagruti Mayee Dash</h1>
+
+      <p>
+        Journalism & Media Communication Professional specializing in
+        content writing, public communication, social media management,
+        photography, videography and digital storytelling.
+      </p>
+
+      <a href="#contact" class="btn">Contact Me</a>
+
+    </div>
+
+  </section>
+
+  <section id="about">
+
+  <h2 class="section-title">About Me</h2>
+
+  <div class="card">
+
+    <p style="line-height:1.9; font-size:18px;">
+
+      With more than two years of experience in the communication sector,
+      I have honed my skills in content writing, visual design,
+      and public speaking.
+
+      <br><br>
+
+      My journey began at a web portal, where I established
+      a solid foundation in digital content development.
+
+      <br><br>
+
+      Following that, I volunteered at a university,
+      where I contributed to website & publishing contents,
+      designing posters, crafting presentations,
+      and managing various communication based projects.
+
+      <br><br>
+
+      These experiences have enabled me to engage diverse audiences
+      with clarity and creativity, and I am now eager
+      to leverage these skills in a new opportunity.
+
+    </p>
+
+  </div>
+
+  </section>
+
+  <section id="experience">
+
+  <h2 class="section-title">Experience</h2>
+
+  <div class="experience-grid">
+
+    <div class="card">
+      <h3>National Games Secretariat Volunteer</h3>
+
+      <p><strong>38th National Games, Dehradun, Uttarakhand</strong></p>
+
+      <p>Jan 2025 - Feb 2025</p>
+
+      <p>
+        Media coverage of sports events, collecting reports,
+        creating captions and feedbacks from sports personnel,
+        photography-videography, and practice session coverage.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Content Writer & Social Media Content Manager</h3>
+
+      <p><strong>Dev Sanskriti Vishwavidyalaya, Haridwar</strong></p>
+
+      <p>Sep 2022 - Sep 2024</p>
+
+      <p>
+        Social media writing, website content management,
+        translation work, press releases, presentations,
+        graphic designing, publishing materials, newsletter
+        design and communication with international delegates.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Graphic Designer & Content Writer</h3>
+
+      <p><strong>Element Fitness, Latvia, Europe</strong></p>
+
+      <p>Apr 2022 - Jun 2022</p>
+
+      <p>
+        Created blogs, pictograms, instruction manuals
+        and digital graphic materials for the organization.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Content Creator</h3>
+
+      <p><strong>Disha News (MP)</strong></p>
+
+      <p>Jun 2021 - Aug 2021</p>
+
+      <p>
+        Created daily news content for the web portal
+        and contributed to digital journalism activities.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Content Creator</h3>
+
+      <p><strong>Yogsatyam (Yoga Organization for Kids)</strong></p>
+
+      <p>Apr 2021</p>
+
+      <p>
+        Created website content and communication material
+        for the organization.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Social Worker</h3>
+
+      <p><strong>Dewas, MP | Dev Sanskriti Vishwavidyalaya</strong></p>
+
+      <p>Dec 2019 - Jan 2020</p>
+
+      <p>
+        Conducted awareness programs in villages and schools
+        focused on social and educational communication.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Intern</h3>
+
+      <p><strong>Navbharat Hindi</strong></p>
+
+      <p>May 2018 - Jun 2018</p>
+
+      <p>
+        Worked at the Bhubaneswar desk reporting
+        local events and journalism activities.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section id="education">
+
+  <h2 class="section-title">Education</h2>
+
+  <div class="experience-grid">
+
+    <div class="card">
+      <h3>Student Exchange Program</h3>
+
+      <p>
+        <strong>
+          Erasmus+ Scholarship
+        </strong>
+      </p>
+
+      <p>
+        Daugavpils Universitate,
+        Daugavpils, Latvia, Europe
+      </p>
+
+      <p>Feb 2022 - Jun 2022</p>
+
+      <p>
+        International academic exchange program
+        under Erasmus+ Scholarship.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>MA Journalism & Communication Studies</h3>
+
+      <p>
+        <strong>
+          Dev Sanskriti Vishwavidyalaya, Haridwar
+        </strong>
+      </p>
+
+      <p>Oct 2020 - Aug 2022</p>
+
+      <p>SGPA: 7.89 (74.95%)</p>
+    </div>
+
+    <div class="card">
+      <h3>BA Journalism & Mass Communication</h3>
+
+      <p>
+        <strong>
+          Dev Sanskriti Vishwavidyalaya, Haridwar
+        </strong>
+      </p>
+
+      <p>Jun 2017 - Sept 2020</p>
+
+      <p>SGPA: 7.55 (71.72%)</p>
+    </div>
+
+    <div class="card">
+      <h3>
+        Diploma in Counselling &
+        Psychotherapies in Indian Context
+      </h3>
+
+      <p>
+        <strong>
+          Dev Sanskriti Vishwavidyalaya, Haridwar
+        </strong>
+      </p>
+
+      <p>Jul 2018 - May 2019</p>
+    </div>
+
+    <div class="card">
+      <h3>
+        XII (Senior Secondary) Commerce
+      </h3>
+
+      <p>
+        <strong>
+          Kendriya Vidyalaya No.3, Bhubaneswar
+        </strong>
+      </p>
+
+      <p>CBSE Board</p>
+
+      <p>Year of Completion: 2016</p>
+
+      <p>Percentage: 51.8%</p>
+    </div>
+
+    <div class="card">
+      <h3>
+        X (Secondary)
+      </h3>
+
+      <p>
+        <strong>
+          Kendriya Vidyalaya No.3, Bhubaneswar
+        </strong>
+      </p>
+
+      <p>CBSE Board</p>
+
+      <p>CGPA: 7.8</p>
+    </div>
+
+  </div>
+
+</section>
+
+  <section id="skills">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-grid">
+
+      <div>Content Writing</div>
+      <div>Photography</div>
+      <div>Videography</div>
+      <div>Adobe Photoshop</div>
+      <div>Adobe Premiere Pro</div>
+      <div>Final Cut Pro</div>
+      <div>Graphic Designing</div>
+      <div>Social Media Management</div>
+      <div>Public Speaking</div>
+      <div>Journalism</div>
+      <div>News Writing</div>
+      <div>Creative Communication</div>
+
+    </div>
+
+  </section>
+
+  <section id="contact">
+
+    <div class="contact">
+
+      <h2 class="section-title" style="color:white;">
+        Contact
+      </h2>
+
+      <p>Email: dashjm.1966@gmail.com</p>
+
+      <p>Phone: +91 90903 703926</p>
+
+      <p>Bhubaneswar, India</p>
+
+      <a href="mailto:dashjm.1966@gmail.com" class="btn">
+        Send Email
+      </a>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>
+      © 2026 Jagruti Mayee Dash | Journalism Portfolio
+    </p>
+  </footer>
+
+</body>
+
+</html>
